@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "archiver": "^6.0.2",
+    "archiver": "^8.0.0",
     "eslint": "^10.17.0",
     "globals": "^17.15.0"
   }
