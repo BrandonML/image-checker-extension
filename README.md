@@ -155,6 +155,7 @@ When using "Show All" mode, you can filter which images are displayed:
 - **activeTab**: Access to the current webpage
 - **scripting**: Inject scripts to analyze images
 - **storage**: Save your preferences and settings
+- **Host access (all sites)**: Show overlays on images on any page, and request each image URL to read its file size and type; nothing is sent to any server of ours
 
 ### Performance Notes
 - Lightweight and efficient

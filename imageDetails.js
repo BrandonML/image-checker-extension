@@ -1,7 +1,6 @@
 // Function to prevent duplicate execution
 (function () {
   const {
-    SUPPORTED_IMAGE_TYPES,
     FILTERABLE_IMAGE_TYPES,
     ASPECT_RATIO_FILTER_MODES,
     ASPECT_RATIO_OPTIONS_SET: ASPECT_RATIO_OPTIONS,
@@ -496,15 +495,6 @@
     };
   }
 
-  function rectsIntersect(rectA, rectB) {
-    return !(
-      rectA.right <= rectB.left ||
-      rectA.left >= rectB.right ||
-      rectA.bottom <= rectB.top ||
-      rectA.top >= rectB.bottom
-    );
-  }
-
   function getIntersectionArea(rectA, rectB) {
     const overlapWidth = Math.max(
       0,
@@ -565,7 +555,6 @@
       window.innerHeight || document.documentElement.clientHeight,
     );
 
-    const isLargeImage = imgPageRect.width >= 500 && imgPageRect.height >= 500;
     const isSmallImage = imgPageRect.width < 250 || imgPageRect.height < 250;
 
     const isLandscape = imgPageRect.width > imgPageRect.height;
@@ -716,7 +705,6 @@
       clearAllOverlays = false,
       trackOverlay = true,
       includePerformanceSection = true,
-      includeSourceMetadata = true,
       allowExternalPlacement = true,
       precalculatedImageRects = null,
     } = options;

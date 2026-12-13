@@ -1,0 +1,21 @@
+{
+  "name": "image-details-inspector",
+  "version": "1.4.1",
+  "private": true,
+  "description": "Chrome extension that inspects image dimensions and aspect ratios with an interactive overlay.",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test",
+    "build": "node build.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BrandonML/image-checker-extension.git"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "archiver": "^6.0.2",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0"
+  }
+}
