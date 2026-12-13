@@ -259,12 +259,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
 });
 
-// This function can be injected into the page to clear details
-function clearImageDetails() {
-    const overlays = document.querySelectorAll('.image-details-overlay');
-    overlays.forEach(overlay => overlay.remove());
-}
-
 // Function to disable inspector mode on the page
 function disableInspectorMode() {
     // Remove any existing overlays
