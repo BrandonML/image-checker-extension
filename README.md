@@ -183,10 +183,10 @@ When using "Show All" mode, you can filter which images are displayed:
 
 ## Privacy & Security
 
-- **No data collection**: Extension doesn't collect or transmit any data
+- **No data collection**: Extension doesn't collect or transmit any data to us or any third party
 - **Local processing**: All analysis happens in your browser
-- **No external requests**: Extension works entirely offline
-- **Minimal permissions**: Only requests necessary permissions
+- **Image requests only**: To read each image's file size and type, the extension requests that image URL from the site that hosts it (a HEAD or small GET request, as the browser would make to load it); nothing else leaves your browser, and there is no analytics or backend
+- **Minimal permissions**: Only requests the permissions listed above, including host access to all sites so overlays and image requests work on any page
 
 ## Development
 
